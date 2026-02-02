@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>crearPokemon</key>
+    <dict>
+        <key>baseurl</key>
+        <string>https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/</string>
+        <key>url</key>
+        <string>https://pokeapi.co/api/v2/pokemon/</string>
+        <key>x-api-key</key>
+        <string>yL285dvequN1GLt1yUCdpiHy8L8lJOlO</string>
+    </dict>
+    <key>crearDetails</key>
+    <dict>
+        <key>baseurl</key>
+        <string>https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/</string>
+        <key>url</key>
+        <string>https://pokeapi.co/api/v2/pokemon/</string>
+        <key>x-api-key</key>
+        <string>yL285dvequN1GLt1yUCdpiHy8L8lJOlO</string>
+    </dict>
+</dict>
+</plist>
