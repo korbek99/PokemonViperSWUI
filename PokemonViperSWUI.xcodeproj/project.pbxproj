@@ -25,6 +25,11 @@
 		D947FE572F30FBAF00F527DC /* Pokemon.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE562F30FBAF00F527DC /* Pokemon.swift */; };
 		D947FE592F30FBCC00F527DC /* PokemonDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE582F30FBCC00F527DC /* PokemonDetails.swift */; };
 		D947FE5B2F30FBE800F527DC /* FavoritePoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE5A2F30FBE800F527DC /* FavoritePoke.swift */; };
+		D947FE5D2F30FCD700F527DC /* LaucherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE5C2F30FCD700F527DC /* LaucherView.swift */; };
+		D947FE5F2F30FD4C00F527DC /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE5E2F30FD4C00F527DC /* HomeView.swift */; };
+		D947FE632F30FEC700F527DC /* PokemonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE622F30FEC700F527DC /* PokemonView.swift */; };
+		D947FE652F30FED400F527DC /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE642F30FED400F527DC /* FavoritesView.swift */; };
+		D947FE672F30FEE000F527DC /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE662F30FEE000F527DC /* InfoView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,6 +71,11 @@
 		D947FE562F30FBAF00F527DC /* Pokemon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pokemon.swift; sourceTree = "<group>"; };
 		D947FE582F30FBCC00F527DC /* PokemonDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetails.swift; sourceTree = "<group>"; };
 		D947FE5A2F30FBE800F527DC /* FavoritePoke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritePoke.swift; sourceTree = "<group>"; };
+		D947FE5C2F30FCD700F527DC /* LaucherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaucherView.swift; sourceTree = "<group>"; };
+		D947FE5E2F30FD4C00F527DC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D947FE622F30FEC700F527DC /* PokemonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonView.swift; sourceTree = "<group>"; };
+		D947FE642F30FED400F527DC /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		D947FE662F30FEE000F527DC /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -189,6 +199,7 @@
 		D947FE432F30FA4000F527DC /* Laucher */ = {
 			isa = PBXGroup;
 			children = (
+				D947FE5C2F30FCD700F527DC /* LaucherView.swift */,
 			);
 			path = Laucher;
 			sourceTree = "<group>";
@@ -196,6 +207,10 @@
 		D947FE442F30FA4B00F527DC /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				D947FE5E2F30FD4C00F527DC /* HomeView.swift */,
+				D947FE622F30FEC700F527DC /* PokemonView.swift */,
+				D947FE642F30FED400F527DC /* FavoritesView.swift */,
+				D947FE662F30FEE000F527DC /* InfoView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -339,7 +354,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D947FE5D2F30FCD700F527DC /* LaucherView.swift in Sources */,
+				D947FE5F2F30FD4C00F527DC /* HomeView.swift in Sources */,
 				D947FE4B2F30FAF800F527DC /* BaseService.swift in Sources */,
+				D947FE632F30FEC700F527DC /* PokemonView.swift in Sources */,
+				D947FE672F30FEE000F527DC /* InfoView.swift in Sources */,
 				D947FE192F30FA0F00F527DC /* ContentView.swift in Sources */,
 				D947FE172F30FA0F00F527DC /* PokemonViperSWUIApp.swift in Sources */,
 				D947FE592F30FBCC00F527DC /* PokemonDetails.swift in Sources */,
@@ -348,6 +367,7 @@
 				D947FE552F30FB8A00F527DC /* APIEndpointModel.swift in Sources */,
 				D947FE572F30FBAF00F527DC /* Pokemon.swift in Sources */,
 				D947FE512F30FB4C00F527DC /* PokemonService.swift in Sources */,
+				D947FE652F30FED400F527DC /* FavoritesView.swift in Sources */,
 				D947FE492F30FAC900F527DC /* Color.swift in Sources */,
 				D947FE4D2F30FB1900F527DC /* NetworkError.swift in Sources */,
 				D947FE532F30FB6B00F527DC /* PokemonDataService.swift in Sources */,
