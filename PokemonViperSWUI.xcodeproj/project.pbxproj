@@ -30,6 +30,13 @@
 		D947FE632F30FEC700F527DC /* PokemonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE622F30FEC700F527DC /* PokemonView.swift */; };
 		D947FE652F30FED400F527DC /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE642F30FED400F527DC /* FavoritesView.swift */; };
 		D947FE672F30FEE000F527DC /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE662F30FEE000F527DC /* InfoView.swift */; };
+		D947FE692F30FF5000F527DC /* PokemonDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE682F30FF5000F527DC /* PokemonDetailsView.swift */; };
+		D947FE702F3269A300F527DC /* PokemonInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE6F2F3269A300F527DC /* PokemonInteractor.swift */; };
+		D947FE722F326E9800F527DC /* PokemonPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE712F326E9800F527DC /* PokemonPresenter.swift */; };
+		D947FE742F326EDD00F527DC /* PokemonRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE732F326EDD00F527DC /* PokemonRouter.swift */; };
+		D947FE772F32A15F00F527DC /* PokemonDetailInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE762F32A15F00F527DC /* PokemonDetailInteractor.swift */; };
+		D947FE792F32A17A00F527DC /* PokemonDetailPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE782F32A17A00F527DC /* PokemonDetailPresenter.swift */; };
+		D947FE7B2F32A19400F527DC /* PokemonDetailRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D947FE7A2F32A19400F527DC /* PokemonDetailRouter.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -76,6 +83,13 @@
 		D947FE622F30FEC700F527DC /* PokemonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonView.swift; sourceTree = "<group>"; };
 		D947FE642F30FED400F527DC /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
 		D947FE662F30FEE000F527DC /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
+		D947FE682F30FF5000F527DC /* PokemonDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetailsView.swift; sourceTree = "<group>"; };
+		D947FE6F2F3269A300F527DC /* PokemonInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonInteractor.swift; sourceTree = "<group>"; };
+		D947FE712F326E9800F527DC /* PokemonPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonPresenter.swift; sourceTree = "<group>"; };
+		D947FE732F326EDD00F527DC /* PokemonRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonRouter.swift; sourceTree = "<group>"; };
+		D947FE762F32A15F00F527DC /* PokemonDetailInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetailInteractor.swift; sourceTree = "<group>"; };
+		D947FE782F32A17A00F527DC /* PokemonDetailPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetailPresenter.swift; sourceTree = "<group>"; };
+		D947FE7A2F32A19400F527DC /* PokemonDetailRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetailRouter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -168,9 +182,7 @@
 		D947FE402F30FA2B00F527DC /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				D947FE4A2F30FAF800F527DC /* BaseService.swift */,
-				D947FE4C2F30FB1900F527DC /* NetworkError.swift */,
-				D947FE4E2F30FB3300F527DC /* AppConfig.swift */,
+				D947FE6E2F31006900F527DC /* Utils */,
 				D947FE502F30FB4C00F527DC /* PokemonService.swift */,
 				D947FE522F30FB6B00F527DC /* PokemonDataService.swift */,
 			);
@@ -207,10 +219,10 @@
 		D947FE442F30FA4B00F527DC /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				D947FE5E2F30FD4C00F527DC /* HomeView.swift */,
-				D947FE622F30FEC700F527DC /* PokemonView.swift */,
-				D947FE642F30FED400F527DC /* FavoritesView.swift */,
-				D947FE662F30FEE000F527DC /* InfoView.swift */,
+				D947FE6D2F31005000F527DC /* Info */,
+				D947FE6C2F31004400F527DC /* Favotites */,
+				D947FE6B2F31003A00F527DC /* Home */,
+				D947FE6A2F31002900F527DC /* Pokemon */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -221,6 +233,71 @@
 				D947FE482F30FAC900F527DC /* Color.swift */,
 			);
 			path = Utils;
+			sourceTree = "<group>";
+		};
+		D947FE6A2F31002900F527DC /* Pokemon */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE7C2F32A4E300F527DC /* Pokemon */,
+				D947FE752F32A15200F527DC /* Details */,
+			);
+			path = Pokemon;
+			sourceTree = "<group>";
+		};
+		D947FE6B2F31003A00F527DC /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE5E2F30FD4C00F527DC /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D947FE6C2F31004400F527DC /* Favotites */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE642F30FED400F527DC /* FavoritesView.swift */,
+			);
+			path = Favotites;
+			sourceTree = "<group>";
+		};
+		D947FE6D2F31005000F527DC /* Info */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE662F30FEE000F527DC /* InfoView.swift */,
+			);
+			path = Info;
+			sourceTree = "<group>";
+		};
+		D947FE6E2F31006900F527DC /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE4E2F30FB3300F527DC /* AppConfig.swift */,
+				D947FE4C2F30FB1900F527DC /* NetworkError.swift */,
+				D947FE4A2F30FAF800F527DC /* BaseService.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		D947FE752F32A15200F527DC /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE682F30FF5000F527DC /* PokemonDetailsView.swift */,
+				D947FE762F32A15F00F527DC /* PokemonDetailInteractor.swift */,
+				D947FE782F32A17A00F527DC /* PokemonDetailPresenter.swift */,
+				D947FE7A2F32A19400F527DC /* PokemonDetailRouter.swift */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		D947FE7C2F32A4E300F527DC /* Pokemon */ = {
+			isa = PBXGroup;
+			children = (
+				D947FE622F30FEC700F527DC /* PokemonView.swift */,
+				D947FE6F2F3269A300F527DC /* PokemonInteractor.swift */,
+				D947FE712F326E9800F527DC /* PokemonPresenter.swift */,
+				D947FE732F326EDD00F527DC /* PokemonRouter.swift */,
+			);
+			path = Pokemon;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -357,10 +434,16 @@
 				D947FE5D2F30FCD700F527DC /* LaucherView.swift in Sources */,
 				D947FE5F2F30FD4C00F527DC /* HomeView.swift in Sources */,
 				D947FE4B2F30FAF800F527DC /* BaseService.swift in Sources */,
+				D947FE772F32A15F00F527DC /* PokemonDetailInteractor.swift in Sources */,
 				D947FE632F30FEC700F527DC /* PokemonView.swift in Sources */,
+				D947FE702F3269A300F527DC /* PokemonInteractor.swift in Sources */,
 				D947FE672F30FEE000F527DC /* InfoView.swift in Sources */,
+				D947FE722F326E9800F527DC /* PokemonPresenter.swift in Sources */,
 				D947FE192F30FA0F00F527DC /* ContentView.swift in Sources */,
+				D947FE7B2F32A19400F527DC /* PokemonDetailRouter.swift in Sources */,
+				D947FE792F32A17A00F527DC /* PokemonDetailPresenter.swift in Sources */,
 				D947FE172F30FA0F00F527DC /* PokemonViperSWUIApp.swift in Sources */,
+				D947FE692F30FF5000F527DC /* PokemonDetailsView.swift in Sources */,
 				D947FE592F30FBCC00F527DC /* PokemonDetails.swift in Sources */,
 				D947FE5B2F30FBE800F527DC /* FavoritePoke.swift in Sources */,
 				D947FE4F2F30FB3300F527DC /* AppConfig.swift in Sources */,
@@ -369,6 +452,7 @@
 				D947FE512F30FB4C00F527DC /* PokemonService.swift in Sources */,
 				D947FE652F30FED400F527DC /* FavoritesView.swift in Sources */,
 				D947FE492F30FAC900F527DC /* Color.swift in Sources */,
+				D947FE742F326EDD00F527DC /* PokemonRouter.swift in Sources */,
 				D947FE4D2F30FB1900F527DC /* NetworkError.swift in Sources */,
 				D947FE532F30FB6B00F527DC /* PokemonDataService.swift in Sources */,
 			);

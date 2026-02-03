@@ -6,17 +6,19 @@
 //
 
 import SwiftUI
-
 struct HomeView: View {
+    // Estado para controlar el menú lateral que pide PokemonView
+    @State private var showMenu = false
     
     var body: some View {
         TabView {
-
-            PokemonView()
+            // Llamamos al Router para que ensamble el módulo VIPER
+            PokemonRouter.createModule(showMenu: $showMenu)
                 .tabItem {
                     Label("Pokemon", systemImage: "circle.grid.2x2.fill")
                 }
 
+            // Aquí harías lo mismo con FavoritesRouter si tuviera VIPER
             FavoritesView()
                 .tabItem {
                     Label("Favorites", systemImage: "star.fill")
@@ -27,7 +29,7 @@ struct HomeView: View {
                     Label("Info", systemImage: "info.circle.fill")
                 }
         }
-        .tint(.black)
+        .tint(.red) // Sugerencia: Rojo queda más "Pokedex" que negro
     }
 }
 
